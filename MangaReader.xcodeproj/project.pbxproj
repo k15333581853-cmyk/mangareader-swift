@@ -1,0 +1,246 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 56;
+ objects = {
+  AF0037000000000000000011 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/AudioQueue.swift"; sourceTree = SOURCE_ROOT; };
+  AF0037000000000000000021 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/DAVAudioStream.swift"; sourceTree = SOURCE_ROOT; };
+  AF0036000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/EPUBNavigator.swift"; sourceTree = SOURCE_ROOT; };
+  AF0037000000000000000012 = {isa = PBXBuildFile; fileRef = AF0037000000000000000011; };
+  AF0036000000000000000002 = {isa = PBXBuildFile; fileRef = AF0036000000000000000001; };
+  AF0035000000000000000011 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/BookPlayback.swift"; sourceTree = SOURCE_ROOT; };
+  AF0035000000000000000012 = {isa = PBXBuildFile; fileRef = AF0035000000000000000011; };
+  AF0035000000000000000021 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/ReadingBookView.swift"; sourceTree = SOURCE_ROOT; };
+  AF0035000000000000000022 = {isa = PBXBuildFile; fileRef = AF0035000000000000000021; };
+  AF0034000000000000000011 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/AudioTypes.swift"; sourceTree = SOURCE_ROOT; };
+  AF0034000000000000000012 = {isa = PBXBuildFile; fileRef = AF0034000000000000000011; };
+  AF0034000000000000000021 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/AudioCatalog.swift"; sourceTree = SOURCE_ROOT; };
+  AF0034000000000000000022 = {isa = PBXBuildFile; fileRef = AF0034000000000000000021; };
+  AF0034000000000000000031 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/AudioPlayer.swift"; sourceTree = SOURCE_ROOT; };
+  AF0034000000000000000032 = {isa = PBXBuildFile; fileRef = AF0034000000000000000031; };
+  AF0034000000000000000041 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/AudioImport.swift"; sourceTree = SOURCE_ROOT; };
+  AF0034000000000000000042 = {isa = PBXBuildFile; fileRef = AF0034000000000000000041; };
+  AF0034000000000000000051 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/AudioShelf.swift"; sourceTree = SOURCE_ROOT; };
+  AF0034000000000000000052 = {isa = PBXBuildFile; fileRef = AF0034000000000000000051; };
+  AF0034000000000000000061 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/AudioNowPlaying.swift"; sourceTree = SOURCE_ROOT; };
+  AF0034000000000000000062 = {isa = PBXBuildFile; fileRef = AF0034000000000000000061; };
+  AF0034000000000000000071 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/AudioCheck.swift"; sourceTree = SOURCE_ROOT; };
+  AF0034000000000000000072 = {isa = PBXBuildFile; fileRef = AF0034000000000000000071; };
+  EA68B0000000000000000031 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/EbookShelf.swift"; sourceTree = SOURCE_ROOT; };
+  EA68B0000000000000000032 = {isa = PBXBuildFile; fileRef = EA68B0000000000000000031; };
+  EA68B0000000000000000021 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/EbookStore.swift"; sourceTree = SOURCE_ROOT; };
+  EA68B0000000000000000022 = {isa = PBXBuildFile; fileRef = EA68B0000000000000000021; };
+  EA68B0000000000000000011 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/EbookReader.swift"; sourceTree = SOURCE_ROOT; };
+  EA68B0000000000000000012 = {isa = PBXBuildFile; fileRef = EA68B0000000000000000011; };
+  EA68B0000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/EbookContent.swift"; sourceTree = SOURCE_ROOT; };
+  EA68B0000000000000000002 = {isa = PBXBuildFile; fileRef = EA68B0000000000000000001; };
+  F1B00C000000000000000017 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/OPDS.swift"; sourceTree = SOURCE_ROOT; };
+  F1B00C000000000000000018 = {isa = PBXBuildFile; fileRef = F1B00C000000000000000017; };
+  F1B00C000000000000000015 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/Transfers.swift"; sourceTree = SOURCE_ROOT; };
+  F1B00C000000000000000016 = {isa = PBXBuildFile; fileRef = F1B00C000000000000000015; };
+  F1B00C000000000000000013 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/ReaderProfile.swift"; sourceTree = SOURCE_ROOT; };
+  F1B00C000000000000000014 = {isa = PBXBuildFile; fileRef = F1B00C000000000000000013; };
+  AC1B01000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/ReadingStatisticsView.swift"; sourceTree = SOURCE_ROOT; };
+  AC1B01000000000000000002 = {isa = PBXBuildFile; fileRef = AC1B01000000000000000001; };
+  AC1B01000000000000000011 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/ReadingHeatCalendar.swift"; sourceTree = SOURCE_ROOT; };
+  AC1B01000000000000000012 = {isa = PBXBuildFile; fileRef = AC1B01000000000000000011; };
+  AC1B01000000000000000021 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/ReadingRankings.swift"; sourceTree = SOURCE_ROOT; };
+  AC1B01000000000000000022 = {isa = PBXBuildFile; fileRef = AC1B01000000000000000021; };
+  AC1B01000000000000000031 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/ReadingTrendChart.swift"; sourceTree = SOURCE_ROOT; };
+  AC1B01000000000000000032 = {isa = PBXBuildFile; fileRef = AC1B01000000000000000031; };
+  F1B00C000000000000000011 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/ReadingStatistics.swift"; sourceTree = SOURCE_ROOT; };
+  F1B00C000000000000000012 = {isa = PBXBuildFile; fileRef = F1B00C000000000000000011; };
+  F1B00C000000000000000007 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/PageSmoothing.swift"; sourceTree = SOURCE_ROOT; };
+  F1B00C000000000000000008 = {isa = PBXBuildFile; fileRef = F1B00C000000000000000007; };
+  F1B00C000000000000000005 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/ReaderControls.swift"; sourceTree = SOURCE_ROOT; };
+  F1B00C000000000000000006 = {isa = PBXBuildFile; fileRef = F1B00C000000000000000005; };
+  F1B00C000000000000000003 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/RemotePDF.swift"; sourceTree = SOURCE_ROOT; };
+  F1B00C000000000000000001 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/BookPageCurl.swift"; sourceTree = SOURCE_ROOT; };
+  F1B00C000000000000000002 = { isa = PBXBuildFile; fileRef = F1B00C000000000000000001; };
+  284F37AD4EE99F0BDF10FA4C = {
+   isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/ComicArchive.swift"; sourceTree = SOURCE_ROOT;
+  };
+  7E0EFB44E19DFB1BB7178F49 = {
+   isa = PBXBuildFile; fileRef = 284F37AD4EE99F0BDF10FA4C;
+  };
+  A9E3A58BD32D27F99B29A545 = {
+   isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/ComicPages.swift"; sourceTree = SOURCE_ROOT;
+  };
+  D6C362B8F049E1DBDF9EED8C = {
+   isa = PBXBuildFile; fileRef = A9E3A58BD32D27F99B29A545;
+  };
+  65CFEB4177B1E53AEFBD7AA3 = {
+   isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/ComicTypes.swift"; sourceTree = SOURCE_ROOT;
+  };
+  1F6E92ED1B0C813907CB9821 = {
+   isa = PBXBuildFile; fileRef = 65CFEB4177B1E53AEFBD7AA3;
+  };
+  402909C4728512C28FF614E2 = {
+   isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/DAVSettings.swift"; sourceTree = SOURCE_ROOT;
+  };
+  5171A689BDA4499D71D6377D = {
+   isa = PBXBuildFile; fileRef = 402909C4728512C28FF614E2;
+  };
+  819A60B52E9FFDCBBE8BA017 = {
+   isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/Enhancement.swift"; sourceTree = SOURCE_ROOT;
+  };
+  A25CD4E7B5003B22250F2B98 = {
+   isa = PBXBuildFile; fileRef = 819A60B52E9FFDCBBE8BA017;
+  };
+  CFDFBCE0448B7AD4371E4AB6 = {
+   isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/LibraryStore.swift"; sourceTree = SOURCE_ROOT;
+  };
+  57315C86196EC3A4801401A8 = {
+   isa = PBXBuildFile; fileRef = CFDFBCE0448B7AD4371E4AB6;
+  };
+  6D46ED319A9F282A155D0E52 = {
+   isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/LibraryViews.swift"; sourceTree = SOURCE_ROOT;
+  };
+  CC2819EE37196DE9456C4C68 = {
+   isa = PBXBuildFile; fileRef = 6D46ED319A9F282A155D0E52;
+  };
+  3177804226FE5FA358EC56D9 = {
+   isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/MangaReaderApp.swift"; sourceTree = SOURCE_ROOT;
+  };
+  D35E190E75EFE625C590E907 = {
+   isa = PBXBuildFile; fileRef = 3177804226FE5FA358EC56D9;
+  };
+  22A46CFA6CCB252A02B09908 = {
+   isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/Reader.swift"; sourceTree = SOURCE_ROOT;
+  };
+  39A8BC7DE1D8984D5A5E2AB9 = {
+   isa = PBXBuildFile; fileRef = 22A46CFA6CCB252A02B09908;
+  };
+  77FEEF40300A8119B1E51B17 = {
+   isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/RemoteViews.swift"; sourceTree = SOURCE_ROOT;
+  };
+  EDE8232EEE3E428554012AF2 = {
+   isa = PBXBuildFile; fileRef = 77FEEF40300A8119B1E51B17;
+  };
+  36A40D9B4F659FFC9E62B752 = {
+   isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/WebDAV.swift"; sourceTree = SOURCE_ROOT;
+  };
+  8FB59C691A8ECEF5A23269ED = {
+   isa = PBXBuildFile; fileRef = 36A40D9B4F659FFC9E62B752;
+  };
+  51F50683EBF92F900007E3D2 = {
+   isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = "Sources/Models/Waifu2xAnime2x.mlmodel"; sourceTree = SOURCE_ROOT;
+  };
+  7E3F26575420311433431E20 = {
+   isa = PBXBuildFile; fileRef = 51F50683EBF92F900007E3D2;
+  };
+  BB307B8B4DB6C6FE5578905B = {
+   isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Sources/Resources/Assets.xcassets"; sourceTree = SOURCE_ROOT;
+  };
+  94693301EF24F7DE807E7E14 = {
+   isa = PBXBuildFile; fileRef = BB307B8B4DB6C6FE5578905B;
+  };
+  E7D7716316BF0EE8B48EFC62 = {
+   isa = PBXFileReference; lastKnownFileType = text; path = "Sources/Resources/Waifu2x-LICENSE.txt"; sourceTree = SOURCE_ROOT;
+  };
+  16DA98F9B8F13291AAC34D77 = {
+   isa = PBXBuildFile; fileRef = E7D7716316BF0EE8B48EFC62;
+  };
+  38A007151ABE87CC01A5B6E9 = {
+   isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MangaReader.app; sourceTree = BUILT_PRODUCTS_DIR;
+  };
+  BCE16DD0260827ECF338C787 = {
+   isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (AF0037000000000000000012, AF0036000000000000000002, AF0035000000000000000022, AF0035000000000000000012, AF0034000000000000000012, AF0034000000000000000022, AF0034000000000000000032, AF0034000000000000000042, AF0034000000000000000052, AF0034000000000000000062, AF0034000000000000000072, EA68B0000000000000000032, EA68B0000000000000000022, EA68B0000000000000000012, EA68B0000000000000000002, F1B00C000000000000000002, F1B00C000000000000000018, F1B00C000000000000000016, F1B00C000000000000000014, AC1B01000000000000000002, AC1B01000000000000000012, AC1B01000000000000000022, AC1B01000000000000000032, F1B00C000000000000000012, F1B00C000000000000000006, F1B00C000000000000000008, 7E0EFB44E19DFB1BB7178F49, D6C362B8F049E1DBDF9EED8C, 1F6E92ED1B0C813907CB9821, 5171A689BDA4499D71D6377D, A25CD4E7B5003B22250F2B98, 57315C86196EC3A4801401A8, CC2819EE37196DE9456C4C68, D35E190E75EFE625C590E907, 39A8BC7DE1D8984D5A5E2AB9, EDE8232EEE3E428554012AF2, 8FB59C691A8ECEF5A23269ED, 7E3F26575420311433431E20,); runOnlyForDeploymentPostprocessing = 0;
+  };
+  0189424A5A60FED329FA868E = {
+   isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (94693301EF24F7DE807E7E14, 16DA98F9B8F13291AAC34D77,); runOnlyForDeploymentPostprocessing = 0;
+  };
+  7561BFB015D8F536760CB671 = {
+   isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (989D5F468DF0FD85FB040317, AF0036000000000000000012, AF0036000000000000000022, AF0036000000000000000032,); runOnlyForDeploymentPostprocessing = 0;
+  };
+  6CFC827E67DCAE34C72B9CED = {
+   isa = PBXGroup; children = (9FE4B5428B3E28F1C9A0DF64, F6F69D390CCBC9ED0A008C32, A8128868864D9046508D635C,); sourceTree = "<group>";
+  };
+  9FE4B5428B3E28F1C9A0DF64 = {
+   isa = PBXGroup; children = (AF0037000000000000000011, AF0037000000000000000021, AF0036000000000000000001, AF0035000000000000000021, AF0035000000000000000011, AF0034000000000000000011, AF0034000000000000000021, AF0034000000000000000031, AF0034000000000000000041, AF0034000000000000000051, AF0034000000000000000061, AF0034000000000000000071, EA68B0000000000000000031, EA68B0000000000000000021, EA68B0000000000000000011, EA68B0000000000000000001, F1B00C000000000000000001, F1B00C000000000000000017, F1B00C000000000000000015, F1B00C000000000000000013, AC1B01000000000000000001, AC1B01000000000000000011, AC1B01000000000000000021, AC1B01000000000000000031, F1B00C000000000000000011, F1B00C000000000000000003, F1B00C000000000000000005, F1B00C000000000000000007, 284F37AD4EE99F0BDF10FA4C, A9E3A58BD32D27F99B29A545, 65CFEB4177B1E53AEFBD7AA3, 402909C4728512C28FF614E2, 819A60B52E9FFDCBBE8BA017, CFDFBCE0448B7AD4371E4AB6, 6D46ED319A9F282A155D0E52, 3177804226FE5FA358EC56D9, 22A46CFA6CCB252A02B09908, 77FEEF40300A8119B1E51B17, 36A40D9B4F659FFC9E62B752, 51F50683EBF92F900007E3D2,); name = Sources; sourceTree = "<group>";
+  };
+  F6F69D390CCBC9ED0A008C32 = {
+   isa = PBXGroup; children = (BB307B8B4DB6C6FE5578905B, E7D7716316BF0EE8B48EFC62,); name = Resources; sourceTree = "<group>";
+  };
+  A8128868864D9046508D635C = {
+   isa = PBXGroup; children = (38A007151ABE87CC01A5B6E9,); name = Products; sourceTree = "<group>";
+  };
+  0274C06E3BCA1A4BF37FD062 = {
+   isa = XCLocalSwiftPackageReference; relativePath = "Vendor/ComicZIP";
+  };
+  AF0036000000000000000010 = {
+   isa = XCRemoteSwiftPackageReference; repositoryURL = "https://github.com/readium/swift-toolkit.git"; requirement = { kind = exactVersion; version = 3.11.1; };
+  };
+  AF0036000000000000000011 = {
+   isa = XCSwiftPackageProductDependency; package = AF0036000000000000000010; productName = ReadiumShared;
+  };
+  AF0036000000000000000012 = {
+   isa = PBXBuildFile; productRef = AF0036000000000000000011;
+  };
+  AF0036000000000000000021 = {
+   isa = XCSwiftPackageProductDependency; package = AF0036000000000000000010; productName = ReadiumStreamer;
+  };
+  AF0036000000000000000022 = {
+   isa = PBXBuildFile; productRef = AF0036000000000000000021;
+  };
+  AF0036000000000000000031 = {
+   isa = XCSwiftPackageProductDependency; package = AF0036000000000000000010; productName = ReadiumNavigator;
+  };
+  AF0036000000000000000032 = {
+   isa = PBXBuildFile; productRef = AF0036000000000000000031;
+  };
+  8A82F9DF9E747B93BC3C3FE3 = {
+   isa = XCSwiftPackageProductDependency; package = 0274C06E3BCA1A4BF37FD062; productName = ZIPFoundation;
+  };
+  989D5F468DF0FD85FB040317 = {
+   isa = PBXBuildFile; productRef = 8A82F9DF9E747B93BC3C3FE3;
+  };
+  0E8A3AD980EC179856012B7E = {
+   isa = PBXNativeTarget;
+       buildConfigurationList = B440910B32010914D0155F83;
+       buildPhases = (BCE16DD0260827ECF338C787, 7561BFB015D8F536760CB671, 0189424A5A60FED329FA868E,);
+       buildRules = ();
+       dependencies = ();
+       name = MangaReader;
+       packageProductDependencies = (8A82F9DF9E747B93BC3C3FE3, AF0036000000000000000011, AF0036000000000000000021, AF0036000000000000000031,);
+       productName = MangaReader;
+       productReference = 38A007151ABE87CC01A5B6E9;
+       productType = "com.apple.product-type.application";
+  };
+  98F54143AB4E86B28C3AFEE0 = {
+   isa = PBXProject;
+       attributes = { LastUpgradeCheck = 1640; TargetAttributes = { 0E8A3AD980EC179856012B7E = { CreatedOnToolsVersion = 16.4; }; }; };
+       buildConfigurationList = 831D5D50E3DCCA5F3B08F657;
+       compatibilityVersion = "Xcode 14.0";
+       developmentRegion = "zh-Hans";
+       hasScannedForEncodings = 0;
+       knownRegions = ("zh-Hans", en, Base);
+       mainGroup = 6CFC827E67DCAE34C72B9CED;
+       packageReferences = (0274C06E3BCA1A4BF37FD062, AF0036000000000000000010,);
+       productRefGroup = A8128868864D9046508D635C;
+       projectDirPath = "";
+       projectRoot = "";
+       targets = (0E8A3AD980EC179856012B7E,);
+  };
+  89E1FD6268CC0F221A2BE178 = {
+   isa = XCBuildConfiguration; buildSettings = { SDKROOT = "iphoneos"; IPHONEOS_DEPLOYMENT_TARGET = "17.0"; SWIFT_VERSION = "5.0"; CLANG_ENABLE_MODULES = "YES"; CLANG_ENABLE_OBJC_ARC = "YES"; DEBUG_INFORMATION_FORMAT = "dwarf"; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug;
+  };
+  E6DE6C99132752C914FEF632 = {
+   isa = XCBuildConfiguration; buildSettings = { SDKROOT = "iphoneos"; IPHONEOS_DEPLOYMENT_TARGET = "17.0"; SWIFT_VERSION = "5.0"; CLANG_ENABLE_MODULES = "YES"; CLANG_ENABLE_OBJC_ARC = "YES"; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; SWIFT_OPTIMIZATION_LEVEL = "-O"; }; name = Release;
+  };
+  831D5D50E3DCCA5F3B08F657 = {
+   isa = XCConfigurationList; buildConfigurations = (89E1FD6268CC0F221A2BE178, E6DE6C99132752C914FEF632,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;
+  };
+  7082CC0B6FC1282FCEABD07A = {
+   isa = XCBuildConfiguration; buildSettings = { ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon"; CODE_SIGN_STYLE = "Automatic"; CURRENT_PROJECT_VERSION = "1"; GENERATE_INFOPLIST_FILE = "YES"; INFOPLIST_FILE = "Sources/Info.plist"; INFOPLIST_KEY_CFBundleDisplayName = "漫画书库"; INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = "YES"; INFOPLIST_KEY_UIFileSharingEnabled = "YES"; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = "YES"; INFOPLIST_KEY_UILaunchScreen_Generation = "YES"; INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = "YES"; INFOPLIST_KEY_NSLocalNetworkUsageDescription = "用于连接局域网书库，并在你开启 WiFi 传书时接收漫画。"; INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; MARKETING_VERSION = "0.3.20"; PRODUCT_BUNDLE_IDENTIFIER = "io.mangareader.library"; PRODUCT_NAME = "$(TARGET_NAME)"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; TARGETED_DEVICE_FAMILY = "1,2"; SWIFT_EMIT_LOC_STRINGS = "NO"; }; name = Debug;
+  };
+  639A7CA24D39909E713B47F7 = {
+   isa = XCBuildConfiguration; buildSettings = { ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon"; CODE_SIGN_STYLE = "Automatic"; CURRENT_PROJECT_VERSION = "1"; GENERATE_INFOPLIST_FILE = "YES"; INFOPLIST_FILE = "Sources/Info.plist"; INFOPLIST_KEY_CFBundleDisplayName = "漫画书库"; INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = "YES"; INFOPLIST_KEY_UIFileSharingEnabled = "YES"; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = "YES"; INFOPLIST_KEY_UILaunchScreen_Generation = "YES"; INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = "YES"; INFOPLIST_KEY_NSLocalNetworkUsageDescription = "用于连接局域网书库，并在你开启 WiFi 传书时接收漫画。"; INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; MARKETING_VERSION = "0.3.20"; PRODUCT_BUNDLE_IDENTIFIER = "io.mangareader.library"; PRODUCT_NAME = "$(TARGET_NAME)"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; TARGETED_DEVICE_FAMILY = "1,2"; SWIFT_EMIT_LOC_STRINGS = "NO"; }; name = Release;
+  };
+  B440910B32010914D0155F83 = {
+   isa = XCConfigurationList; buildConfigurations = (7082CC0B6FC1282FCEABD07A, 639A7CA24D39909E713B47F7,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;
+  };
+ };
+ rootObject = 98F54143AB4E86B28C3AFEE0;
+}
